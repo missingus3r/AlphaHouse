@@ -1,0 +1,2134 @@
+{
+ "apto1": {
+  "id": 193688100,
+  "title": "Venta de apartamento de 1 dormitorio con terraza en Buceo",
+  "link": "/venta-de-apartamento-de-1-dormitorio-con-terraza-en-buceo/193688100",
+  "address": "Av. Gral. Rivera al 4100",
+  "showAddress": false,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 126420,
+   "admin_included": 126420,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 126420,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "m2": 39,
+  "m2Built": 38,
+  "m2Terrain": 0,
+  "garage": 1,
+  "commonExpenses": {
+   "amount": null,
+   "hidePrice": false,
+   "currency": {
+    "id": null,
+    "name": null
+   }
+  },
+  "construction_year": 2027,
+  "latitude": -34.897293,
+  "longitude": -56.124023,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "En construcción",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "1",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "aptoAprox": {
+  "id": 194391118,
+  "title": "Venta Apartamento 2 Dormitorios Buceo Montevideo",
+  "link": "/venta-apartamento-2-dormitorios-buceo-montevideo/194391118",
+  "address": "Dalmiro Costa ESQ Carlos lallemand",
+  "showAddress": true,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 110000,
+   "admin_included": 110000,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 110000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "m2": 65,
+  "m2Built": 65,
+  "m2Terrain": 65,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 0,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.8924149,
+  "longitude": -56.1228905,
+  "pointType": true,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "Buen estado",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "mono": {
+  "id": 194087575,
+  "title": "Venta, Apartamento, Monoambiente, Buceo",
+  "link": "/venta-apartamento-monoambiente-buceo/194087575",
+  "address": "AV. GRAL. RIVERA 3600",
+  "showAddress": false,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 99800,
+   "admin_included": 102800,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 99800,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "m2": 35,
+  "m2Built": 30,
+  "m2Terrain": 0,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 3000,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.8978004,
+  "longitude": -56.1286576,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "monoConEscondidos": {
+  "id": 190338682,
+  "title": "Venta Monoambiente Flex posible 1 dormitorio | Piso 24 | More Buceo | Renta activa",
+  "link": "/venta-monoambiente-flex-posible-1-dormitorio-piso-24-more-buceo-renta-activa/190338682",
+  "address": "Avenida Mariscal Francisco Solano López 1475, Montevideo Departamento de Montevideo, Uruguay",
+  "showAddress": false,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 185000,
+   "admin_included": 190400,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 185000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "m2": 33,
+  "m2Built": 33,
+  "m2Terrain": 33,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 5400,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.8956685,
+  "longitude": -56.1220576,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "A estrenar",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": [
+   {
+    "id": 193210780,
+    "title": "VENDO MORE BUCEO 3 DORMITORIOS PISO 24",
+    "link": "/vendo-more-buceo-3-dormitorios-piso-24/193210780",
+    "address": "Rivera",
+    "showAddress": false,
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    },
+    "operation_type": {
+     "id": 1,
+     "name": "Venta"
+    },
+    "price": {
+     "amount": 437969,
+     "admin_included": 437969,
+     "hidePrice": false,
+     "currency": {
+      "id": 1,
+      "name": "U$S",
+      "rate": 1
+     }
+    },
+    "price_amount_usd": 437969,
+    "hidePrice": false,
+    "currency": "U$S",
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "m2": 112,
+    "m2Built": 112,
+    "m2Terrain": 128,
+    "garage": 0,
+    "commonExpenses": {
+     "amount": null,
+     "hidePrice": false,
+     "currency": {
+      "id": 2,
+      "name": "$"
+     }
+    },
+    "construction_year": 2024,
+    "latitude": -34.896949,
+    "longitude": -56.124774,
+    "pointType": true,
+    "isProject": false,
+    "isProjectUnit": false,
+    "active": true,
+    "finalization_date": null,
+    "project": [],
+    "commercial_units": [],
+    "technicalSheet": [
+     {
+      "field": "construction_state_name",
+      "value": "A estrenar",
+      "text": "Estado"
+     },
+     {
+      "field": "garage",
+      "value": "",
+      "text": "Garajes"
+     }
+    ],
+    "locations": {
+     "state": [
+      {
+       "name": "Montevideo",
+       "slug": [
+        "state-uruguay-montevideo"
+       ]
+      }
+     ],
+     "neighbourhood": [
+      {
+       "name": "Buceo",
+       "slug": [
+        "neighbourhood-montevideo-buceo"
+       ]
+      }
+     ]
+    },
+    "duplicated": []
+   }
+  ]
+ },
+ "casa": {
+  "id": 194506780,
+  "title": "Venta casa Malvin, Hermoso chalet ingles a m. del mar, 2 plantas, excelente construcción, 3-4 dorm. Cochera x 3. Mas apto independiente en PH",
+  "link": "/venta-casa-malvin-hermoso-chalet-ingles-a-m-del-mar-2-plantas-excelente-construccion-3-4-dorm-cochera-x-3-mas-apto-independiente-en-ph/194506780",
+  "address": "JUAN M. ESPINOSA 1417",
+  "showAddress": true,
+  "property_type": {
+   "id": 1,
+   "name": "Casa"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 425000,
+   "admin_included": 425000,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 425000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 3,
+  "bathrooms": 3,
+  "m2": 138,
+  "m2Built": 138,
+  "m2Terrain": 138,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 0,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.8957111,
+  "longitude": -56.1305586,
+  "pointType": true,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "Excelente estado",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "casa0": {
+  "id": 194350872,
+  "title": "Casa Venta 2 Monoambientes Buceo Montevideo iMas.uy LC *",
+  "link": "/casa-venta-2-monoambientes-buceo-montevideo-imasuy-lc/194350872",
+  "address": "FRANCISCO SOLANO LOPEZ 1700",
+  "showAddress": false,
+  "property_type": {
+   "id": 1,
+   "name": "Casa"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 195000,
+   "admin_included": 195000,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 195000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 0,
+  "bathrooms": 2,
+  "m2": 148,
+  "m2Built": 100,
+  "m2Terrain": 0,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": null,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": 2026,
+  "latitude": -34.89085923091279,
+  "longitude": -56.12600684165955,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "terreno": {
+  "id": 194372804,
+  "title": "Terreno en Venta en Zona Buceo - WTC",
+  "link": "/terreno-en-venta-en-zona-buceo-wtc/194372804",
+  "address": "Sin dirección",
+  "showAddress": false,
+  "property_type": {
+   "id": 3,
+   "name": "Terreno"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 420000,
+   "admin_included": 420000,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 420000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 0,
+  "bathrooms": 0,
+  "m2": 444,
+  "m2Built": 444,
+  "m2Terrain": 444,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 0,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.89972334236,
+  "longitude": -56.13653489236,
+  "pointType": true,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "oficina": {
+  "id": 194002077,
+  "title": "VENTA OFICINA EN WORLD TRADE CENTER, rentada, excelente inquilino y garantía!!",
+  "link": "/venta-oficina-en-world-trade-center-rentada-excelente-inquilino-y-garantia/194002077",
+  "address": "Av.Gral Rivera 3868",
+  "showAddress": true,
+  "property_type": {
+   "id": 5,
+   "name": "Oficina"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 200000,
+   "admin_included": 212000,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 200000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 0,
+  "bathrooms": 2,
+  "m2": 53,
+  "m2Built": 53.45,
+  "m2Terrain": null,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 12000,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.899745805668,
+  "longitude": -56.129652573487,
+  "pointType": true,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "Buen estado",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "local": {
+  "id": 193975687,
+  "title": "Rambla y Solano Lopez, 700 m2 de salón comercial , parte con doble altura y frente de 20 mts y explanada de 250 m2 !!",
+  "link": "/rambla-y-solano-lopez-700-m2-de-salon-comercial-parte-con-doble-altura-y-frente-de-20-mts-y-explanada-de-250-m2/193975687",
+  "address": "Rambla y Solano Lopez, 700 m2 de salón comercial , parte con doble altura y frente de 20 mts y explanada de 250 m2 !!",
+  "showAddress": false,
+  "property_type": {
+   "id": 4,
+   "name": "Local Comercial"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 2500000,
+   "admin_included": 2500000,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$",
+    "rate": 40.613
+   }
+  },
+  "price_amount_usd": 61557,
+  "hidePrice": false,
+  "currency": "$",
+  "bedrooms": 0,
+  "bathrooms": 2,
+  "m2": 735,
+  "m2Built": 0,
+  "m2Terrain": 1000,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": null,
+   "hidePrice": false,
+   "currency": {
+    "id": null,
+    "name": null
+   }
+  },
+  "construction_year": 2009,
+  "latitude": -34.8977301,
+  "longitude": -56.1194577,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "Excelente estado",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "cochera": {
+  "id": 194083316,
+  "title": "metros ",
+  "link": "/metros/194083316",
+  "address": "José Leguizamón 3552, Montevideo Departamento de Montevideo, Uruguay",
+  "showAddress": true,
+  "property_type": {
+   "id": 8,
+   "name": "Garaje o Cochera"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 1103260,
+   "admin_included": 1103260,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 1103260,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": -1,
+  "bathrooms": 0,
+  "m2": 0,
+  "m2Built": 0,
+  "m2Terrain": 0,
+  "garage": 3,
+  "commonExpenses": {
+   "amount": null,
+   "hidePrice": false,
+   "currency": {
+    "id": null,
+    "name": null
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.8957018,
+  "longitude": -56.138355,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "En construcción",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "3",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "pozo": {
+  "id": 192174111,
+  "title": "Venta De Apartamento De 2 Dormitorios Con Terraza En Buceo!",
+  "link": "/venta-de-apartamento-de-2-dormitorios-con-terraza-en-buceo/192174111",
+  "address": "Donizetti 1367, Montevideo Departamento de Montevideo, Uruguay",
+  "showAddress": false,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 229000,
+   "admin_included": 229001,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 229000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "m2": 73,
+  "m2Built": 73,
+  "m2Terrain": 0,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 1,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.897961,
+  "longitude": -56.12198489999999,
+  "pointType": true,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "En Pozo",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "proyecto": {
+  "id": 15017461,
+  "title": "BeOne Caracas y Rivera (R)",
+  "link": "/proyectos/beone-caracas-y-rivera-r/15017461",
+  "address": "Rivera y Caracas",
+  "showAddress": true,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 214268,
+   "admin_included": 0,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 214268,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "m2": 83.99,
+  "m2Built": 38.23,
+  "m2Terrain": 83.99,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": null,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": "-34.89967346",
+  "longitude": "-56.13372803",
+  "pointType": false,
+  "isProject": true,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": "",
+  "project": [],
+  "commercial_units": [
+   {
+    "id": 193291465,
+    "bedrooms": 0,
+    "m2": 38.23,
+    "price": {
+     "amount": 102656,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403683,
+    "bedrooms": 0,
+    "m2": 40.41,
+    "price": {
+     "amount": 107453,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403682,
+    "bedrooms": 0,
+    "m2": 42.73,
+    "price": {
+     "amount": 112716,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403688,
+    "bedrooms": 0,
+    "m2": 42.73,
+    "price": {
+     "amount": 115537,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403694,
+    "bedrooms": 0,
+    "m2": 42.73,
+    "price": {
+     "amount": 117306,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192566083,
+    "bedrooms": 0,
+    "m2": 42.73,
+    "price": {
+     "amount": 119076,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403723,
+    "bedrooms": 1,
+    "m2": 63.7,
+    "price": {
+     "amount": 141425,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403680,
+    "bedrooms": 1,
+    "m2": 54.97,
+    "price": {
+     "amount": 141530,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 194372911,
+    "bedrooms": 1,
+    "m2": 52.78,
+    "price": {
+     "amount": 142525,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403686,
+    "bedrooms": 1,
+    "m2": 54.88,
+    "price": {
+     "amount": 145131,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403724,
+    "bedrooms": 0,
+    "m2": 56.11,
+    "price": {
+     "amount": 155610,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403725,
+    "bedrooms": 1,
+    "m2": 83.95,
+    "price": {
+     "amount": 155841,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403707,
+    "bedrooms": 1,
+    "m2": 56.19,
+    "price": {
+     "amount": 157395,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403712,
+    "bedrooms": 1,
+    "m2": 56.19,
+    "price": {
+     "amount": 161675,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403717,
+    "bedrooms": 1,
+    "m2": 55.64,
+    "price": {
+     "amount": 166082,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403721,
+    "bedrooms": 1,
+    "m2": 55.64,
+    "price": {
+     "amount": 170306,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403720,
+    "bedrooms": 1,
+    "m2": 52.73,
+    "price": {
+     "amount": 171232,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403715,
+    "bedrooms": 1,
+    "m2": 55.51,
+    "price": {
+     "amount": 171612,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 194372912,
+    "bedrooms": 1,
+    "m2": 82.29,
+    "price": {
+     "amount": 190497,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403722,
+    "bedrooms": 1,
+    "m2": 76.57,
+    "price": {
+     "amount": 195338,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403718,
+    "bedrooms": 1,
+    "m2": 159.08,
+    "price": {
+     "amount": 211539,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403713,
+    "bedrooms": 2,
+    "m2": 83.99,
+    "price": {
+     "amount": 214268,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403690,
+    "bedrooms": 2,
+    "m2": 93.41,
+    "price": {
+     "amount": 233964,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 192403684,
+    "bedrooms": 2,
+    "m2": 109.53,
+    "price": {
+     "amount": 236040,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 194276858,
+    "bedrooms": 2,
+    "m2": 93.41,
+    "price": {
+     "amount": 237815,
+     "admin_included": 0,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   }
+  ],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "En construcción",
+    "text": "Estado"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "proyectoConId": {
+  "id": 193992578,
+  "title": "Casa Spazio",
+  "link": "/casa-spazio/193992578",
+  "address": "Asamblea & Juan M. Espinosa, Montevideo Departamento de Montevideo, Uruguay",
+  "showAddress": true,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 118337,
+   "admin_included": 118337,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 118337,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "m2": 36.99,
+  "m2Built": 68.39,
+  "m2Terrain": null,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 0,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.895609,
+  "longitude": -56.1233407,
+  "pointType": false,
+  "isProject": true,
+  "isProjectUnit": true,
+  "active": true,
+  "finalization_date": null,
+  "project": {
+   "id": 15018697,
+   "title": "Casa Spazio"
+  },
+  "commercial_units": [
+   {
+    "id": 193992579,
+    "bedrooms": 0,
+    "m2": 36.99,
+    "price": {
+     "amount": 118337,
+     "admin_included": 118337,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992581,
+    "bedrooms": 0,
+    "m2": 36.99,
+    "price": {
+     "amount": 119951,
+     "admin_included": 119951,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992584,
+    "bedrooms": 0,
+    "m2": 36.99,
+    "price": {
+     "amount": 121388,
+     "admin_included": 121388,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992573,
+    "bedrooms": 0,
+    "m2": 63.04,
+    "price": {
+     "amount": 154914,
+     "admin_included": 154914,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992574,
+    "bedrooms": 1,
+    "m2": 48.22,
+    "price": {
+     "amount": 163761,
+     "admin_included": 163761,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992575,
+    "bedrooms": 1,
+    "m2": 52.84,
+    "price": {
+     "amount": 170688,
+     "admin_included": 170688,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992582,
+    "bedrooms": 1,
+    "m2": 59.45,
+    "price": {
+     "amount": 171527,
+     "admin_included": 171527,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992585,
+    "bedrooms": 1,
+    "m2": 51.13,
+    "price": {
+     "amount": 174323,
+     "admin_included": 174323,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992578,
+    "bedrooms": 1,
+    "m2": 68.39,
+    "price": {
+     "amount": 175445,
+     "admin_included": 175445,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992572,
+    "bedrooms": 1,
+    "m2": 78.13,
+    "price": {
+     "amount": 187556,
+     "admin_included": 187556,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992576,
+    "bedrooms": 1,
+    "m2": 74.77,
+    "price": {
+     "amount": 188689,
+     "admin_included": 188689,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992568,
+    "bedrooms": 1,
+    "m2": 87.49,
+    "price": {
+     "amount": 189575,
+     "admin_included": 189575,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992586,
+    "bedrooms": 1,
+    "m2": 82.96,
+    "price": {
+     "amount": 191001,
+     "admin_included": 191001,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992567,
+    "bedrooms": 1,
+    "m2": 90.01,
+    "price": {
+     "amount": 193127,
+     "admin_included": 193127,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992580,
+    "bedrooms": 2,
+    "m2": 74.13,
+    "price": {
+     "amount": 243952,
+     "admin_included": 243952,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992571,
+    "bedrooms": 2,
+    "m2": 103.14,
+    "price": {
+     "amount": 246224,
+     "admin_included": 246224,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992569,
+    "bedrooms": 2,
+    "m2": 123.46,
+    "price": {
+     "amount": 256391,
+     "admin_included": 256391,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992570,
+    "bedrooms": 2,
+    "m2": 105.81,
+    "price": {
+     "amount": 260599,
+     "admin_included": 260599,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992583,
+    "bedrooms": 2,
+    "m2": 100.38,
+    "price": {
+     "amount": 303250,
+     "admin_included": 303250,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   },
+   {
+    "id": 193992587,
+    "bedrooms": 2,
+    "m2": 166.58,
+    "price": {
+     "amount": 308911,
+     "admin_included": 308911,
+     "hidePrice": false,
+     "currency": "U$S",
+     "currency_id": 1
+    },
+    "property_type": {
+     "id": 2,
+     "name": "Apartamento"
+    }
+   }
+  ],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "En construcción",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "alquilerPesos": {
+  "id": 194570430,
+  "title": "Alquiler Apartamento 1 Dormitorio en Buceo! Excelente Ubicación",
+  "link": "/alquiler-apartamento-1-dormitorio-en-buceo-excelente-ubicacion/194570430",
+  "address": "Humberto I 4019",
+  "showAddress": true,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 2,
+   "name": "Alquiler"
+  },
+  "price": {
+   "amount": 22500,
+   "admin_included": 26800,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$",
+    "rate": 40.613
+   }
+  },
+  "price_amount_usd": 554,
+  "hidePrice": false,
+  "currency": "$",
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "m2": 32,
+  "m2Built": 32,
+  "m2Terrain": null,
+  "garage": 0,
+  "commonExpenses": {
+   "amount": 4300,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.890600127729,
+  "longitude": -56.127627695241,
+  "pointType": true,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "Excelente estado",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "ceroCero": {
+  "id": 193178735,
+  "title": "Apartamento en venta en Buceo",
+  "link": "/apartamento-en-venta-en-buceo/193178735",
+  "address": "Av. Rivera 4237 esq. Solano López",
+  "showAddress": false,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 435000,
+   "admin_included": 449949,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 435000,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 3,
+  "bathrooms": 3,
+  "m2": 128,
+  "m2Built": 112,
+  "m2Terrain": 0,
+  "garage": 1,
+  "commonExpenses": {
+   "amount": 14949,
+   "hidePrice": false,
+   "currency": {
+    "id": 2,
+    "name": "$"
+   }
+  },
+  "construction_year": 2026,
+  "latitude": -0.0008109243779834727,
+  "longitude": -0.0014703019488353625,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "A estrenar",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "1",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Montevideo",
+     "slug": [
+      "state-uruguay-montevideo"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Buceo",
+     "slug": [
+      "neighbourhood-montevideo-buceo"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ },
+ "signo": {
+  "id": 194552964,
+  "title": "Venta Apartamento 1 dormitorio Boulevard Artigas Maldonado",
+  "link": "/venta-apartamento-1-dormitorio-boulevard-artigas-maldonado/194552964",
+  "address": "Boulevard Artigas",
+  "showAddress": false,
+  "property_type": {
+   "id": 2,
+   "name": "Apartamento"
+  },
+  "operation_type": {
+   "id": 1,
+   "name": "Venta"
+  },
+  "price": {
+   "amount": 95777,
+   "admin_included": 95777,
+   "hidePrice": false,
+   "currency": {
+    "id": 1,
+    "name": "U$S",
+    "rate": 1
+   }
+  },
+  "price_amount_usd": 95777,
+  "hidePrice": false,
+  "currency": "U$S",
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "m2": 36,
+  "m2Built": 36,
+  "m2Terrain": 36,
+  "garage": 1,
+  "commonExpenses": {
+   "amount": null,
+   "hidePrice": false,
+   "currency": {
+    "id": null,
+    "name": null
+   }
+  },
+  "construction_year": null,
+  "latitude": -34.9056974431,
+  "longitude": 54.9474668179,
+  "pointType": false,
+  "isProject": false,
+  "isProjectUnit": false,
+  "active": true,
+  "finalization_date": null,
+  "project": [],
+  "commercial_units": [],
+  "technicalSheet": [
+   {
+    "field": "construction_state_name",
+    "value": "A estrenar",
+    "text": "Estado"
+   },
+   {
+    "field": "garage",
+    "value": "1",
+    "text": "Garajes"
+   }
+  ],
+  "locations": {
+   "state": [
+    {
+     "name": "Maldonado",
+     "slug": [
+      "state-uruguay-maldonado"
+     ]
+    }
+   ],
+   "neighbourhood": [
+    {
+     "name": "Maldonado",
+     "slug": [
+      "neighbourhood-maldonado-maldonado"
+     ]
+    }
+   ]
+  },
+  "duplicated": []
+ }
+}

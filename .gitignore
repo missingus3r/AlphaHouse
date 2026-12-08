@@ -1,0 +1,15 @@
+node_modules/
+data/ui-state.json
+data/inbox/*.json
+*.tmp
+data/pins.json
+data/barrios-marcados.json
+data/fuentes.json
+.claude/settings.local.json
+data/barrido.json
+data/*.lock
+scripts/maldonado/osm.json
+# Locales: no van al repo público
+PENDIENTES.md
+docs/superpowers/
+.superpowers/

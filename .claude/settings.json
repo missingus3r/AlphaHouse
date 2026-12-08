@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Bash(node tools/pin.mjs:*)",
+      "Bash(node tools/geocode.mjs:*)",
+      "Bash(node tools/ficha.mjs:*)",
+      "Read(data/**)",
+      "Write(data/inbox/**)",
+      "Edit(data/inbox/**)"
+    ]
+  }
+}

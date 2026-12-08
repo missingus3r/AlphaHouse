@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; font-src 'self' data:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlphaHouse</title>
+<link rel="stylesheet" href="../../node_modules/leaflet/dist/leaflet.css">
+<link rel="stylesheet" href="../../node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<div class="shell" id="shell">
+  <section class="mapcol">
+    <header class="bar">
+      <h1>AlphaHouse</h1>
+      <div class="barbtns">
+        <div class="seg" id="vista" role="radiogroup" aria-label="Vista: el mapa o todas las publicaciones en tarjetas">
+          <button type="button" role="radio" data-vista="mapa" aria-checked="true">Mapa</button><button type="button" role="radio" data-vista="grilla" aria-checked="false" tabindex="-1">Grilla</button>
+        </div>
+        <div class="seg" id="region" role="radiogroup" aria-label="Región: qué barrios se listan y qué trae Actualizar avisos">
+          <button type="button" role="radio" data-region="montevideo" aria-checked="true">Montevideo</button><button type="button" role="radio" data-region="maldonado" aria-checked="false" tabindex="-1">Maldonado</button>
+        </div>
+        <div class="seg" id="operacion" role="radiogroup" aria-label="Operación: qué busca Claude y qué pines se ven">
+          <button type="button" role="radio" data-op="venta" aria-checked="true">Venta</button><button type="button" role="radio" data-op="alquiler" aria-checked="false" tabindex="-1">Alquiler</button><button type="button" role="radio" data-op="ambos" aria-checked="false" tabindex="-1">Ambos</button>
+        </div>
+        <label class="chip"><input type="checkbox" id="tiles" checked><span>Calles</span></label>
+        <button type="button" class="chip" id="reset">Ver todo</button>
+        <button type="button" class="chip" id="vercl" aria-pressed="true"><span class="dot" id="vercldot"></span>Claude</button>
+      </div>
+    </header>
+    <div class="mapbox">
+      <div id="map"></div>
+      <div class="abajo">
+        <div class="ocultos" id="avisoocultos" role="status" hidden></div>
+        <div class="barraprecio" id="barraprecio"></div>
+      </div>
+      <div class="panel" id="panel">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" class="tab on" data-tab="capas">Capas</button>
+          <button type="button" role="tab" class="tab" data-tab="pines">Pines <span id="pincount">0</span></button>
+          <button type="button" role="tab" class="tab" data-tab="fuentes">Páginas <span id="fuentecount">0</span></button>
+          <button type="button" class="tab fold" id="fold" aria-label="Plegar panel">–</button>
+        </div>
+        <div class="tabbody" id="tab-capas">
+          <label class="tog"><input type="checkbox" data-k="1" checked><span class="sw s1"></span>Tope de gama</label>
+          <label class="tog"><input type="checkbox" data-k="2" checked><span class="sw s2"></span>Muy caros</label>
+          <label class="tog"><input type="checkbox" data-k="3" checked><span class="sw s3"></span>Caros</label>
+          <label class="tog"><input type="checkbox" data-k="4" checked><span class="sw s4"></span>Medios</label>
+          <label class="tog"><input type="checkbox" data-k="5" checked><span class="sw s5"></span>Accesibles</label>
+          <label class="tog" id="tog0" hidden><input type="checkbox" data-k="0" checked><span class="sw s0"></span>Sin nivel</label>
+          <label class="tog"><input type="checkbox" data-k="g" checked><span class="sw sg"></span>Barrios privados</label>
+          <label class="tog"><input type="checkbox" data-k="pins" checked><span class="sw sp"></span>Pines</label>
+          <div class="list" id="list"></div>
+          <div class="acciones">
+            <button type="button" class="ask" id="buscartodos">Buscar en todos los marcados</button>
+            <button type="button" class="link" id="restablecer" hidden>Restablecer barrios y niveles</button>
+          </div>
+          <div id="info" aria-live="polite"></div>
+        </div>
+        <div class="tabbody" id="tab-pines" hidden>
+          <div class="barrido" id="barrido">
+            <div class="acciones"><button type="button" class="ask" id="actualizar">Actualizar avisos</button><button type="button" class="ghost" id="cancelarbarrido" hidden>Cancelar</button></div>
+            <progress id="barridoprog" max="1" value="0" hidden></progress>
+            <p class="src" id="barridotxt" role="status"></p>
+            <details class="notas" id="barridonotas" hidden><summary></summary><ul></ul></details>
+          </div>
+          <div class="precios" id="avisoprecios" hidden></div>
+          <div id="filtros"></div>
+          <p class="src" id="enlavista"></p>
+          <div class="pinlist" id="pinlist"></div>
+          <div class="acciones"><button type="button" class="ghost" id="revisar">Pedirle a Claude que revise las publicaciones</button></div>
+          <details class="vencidas" id="vencidas" hidden>
+            <summary>Vencidas <span id="vencidacount">0</span></summary>
+            <p class="src">Publicaciones que ya no están. No se muestran en el mapa.</p>
+            <div id="vencidalist"></div>
+          </details>
+          <details class="vencidas" id="descartados" hidden>
+            <summary>Descartados <span id="descartadocount">0</span></summary>
+            <p class="src">Los que quitaste. No vuelven en el próximo barrido.</p>
+            <div id="descartadolist"></div>
+          </details>
+        </div>
+        <div class="tabbody" id="tab-fuentes" hidden>
+          <p class="src">Páginas que Claude revisa en cada búsqueda, además de InfoCasas y Gallito: la web de una inmobiliaria, de un proyecto o un listado de un portal.</p>
+          <form class="fform" id="fuenteform" autocomplete="off">
+            <input type="text" inputmode="url" id="fuenteurl" placeholder="https://…" aria-label="Dirección de la página" required>
+            <input type="text" id="fuentenombre" placeholder="Nombre (opcional)" aria-label="Nombre de la página">
+            <button type="submit" class="ask">Agregar página</button>
+            <p class="ferr" id="fuenteerr" role="alert"></p>
+          </form>
+          <div class="fuentelist" id="fuentelist"></div>
+        </div>
+      </div>
+    </div>
+    <div class="grilla" id="grilla" hidden></div>
+  </section>
+  <div class="splitter" id="splitter" role="separator" aria-orientation="vertical" tabindex="0" title="Arrastrá para cambiar el ancho"></div>
+  <section class="termcol">
+    <header class="bar termbar">
+      <span class="dot" id="termdot"></span>
+      <span class="termtitle">Claude · <span id="cwd">proyecto</span></span>
+      <button type="button" class="chip" id="restart">Reiniciar</button>
+    </header>
+    <div id="term"></div>
+  </section>
+</div>
+<footer class="foot">
+  <span class="aviso" id="aviso" aria-live="polite"></span>
+  <span class="ver" id="ver">AlphaHouse</span>
+</footer>
+</div>
+<script src="../../node_modules/leaflet/dist/leaflet.js"></script>
+<script src="../../node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="../../node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+<script src="../niveles.js"></script>
+<script src="../claves.js"></script>
+<script src="../avisos.js"></script>
+<script src="../filtros.js"></script>
+<script src="../grupos.js"></script>
+<script src="../fotos.js"></script>
+<script src="../grilla.js"></script>
+<script src="aviso.js"></script>
+<script src="operacion.js"></script>
+<script src="capa-pines.js"></script>
+<script src="panel-filtros.js"></script>
+<script src="barra-precio.js"></script>
+<script src="vista-grilla.js"></script>
+<script src="term.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
